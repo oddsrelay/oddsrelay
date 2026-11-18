@@ -1,6 +1,6 @@
 # OddsRelay
 
-Pre-match odds API for UK and Irish bookmakers, bet365 included, with Betfair, Smarkets and Matchbook lay prices. Matched boards, raw prices and historical odds (bookmakers only, since 17 October 2026) as JSON, over one REST API.
+Odds API for bookmakers in the UK & Ireland and 20 more regions: raw prices everywhere, and UK and Irish books, bet365 included, matched to Betfair, Smarkets and Matchbook lay prices. Matched boards, raw prices, in-play prices and historical odds as JSON, over one REST API. History runs from 17 October 2026 in the UK & Ireland and from 16 November 2026 (bookmakers only) in the other regions.
 
 ## Get a key
 
