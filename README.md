@@ -20,8 +20,9 @@ Paid plans are for personal use. Any business, even one using the data only in-h
 | [examples](https://github.com/oddsrelay/examples) | Short programs to copy, one folder each |
 | [odds-board](https://github.com/oddsrelay/odds-board) | An odds board with price alerts, to run under your own name. A recorded day plays with no key |
 | [arbitrage-betting-finder](https://github.com/oddsrelay/arbitrage-betting-finder) | Arbitrage between bookmakers, price drops and extra places in Python. A recorded day runs with no key |
+| [uk-horse-racing-odds](https://github.com/oddsrelay/uk-horse-racing-odds) | UK and Irish horse racing odds as CSV files. A recorded day needs no key, and a Python program writes today's |
 
-The code is MIT licensed and follows the public OpenAPI file. The recorded day in the last two is under CC BY 4.0.
+The code is MIT licensed and follows the public OpenAPI file. The recorded day in the last three is under CC BY 4.0.
 
 ## Docs
 
